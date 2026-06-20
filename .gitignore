@@ -1,0 +1,13 @@
+# Claude / agent —— 代码仓不提交（全局约束第 8 节）
+.claude/
+.omc/
+
+# 本地开发配置（*.local.* 不提交）
+# 注意：配置模板（template.yaml / *.template.* / *.example.*）必须提交，勿忽略
+*.local.*
+
+# 编译产物（第 7 节：编译型语言一应用一二进制，输出到 bin/）
+/bin/
+
+# 系统
+.DS_Store
